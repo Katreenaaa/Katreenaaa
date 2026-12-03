@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **a personal frontend portfolio and practice projects**
 
-- 🌱 I’m currently learning **HTML, CSS, JavaScript, React, and modern frontend tools**
+- 🌱 I’m currently learning **HTML, CSS, JavaScript, React, Node and modern frontend tools**
 
 - 👯 I’m looking to collaborate on **beginner-friendly frontend or community projects**
 
